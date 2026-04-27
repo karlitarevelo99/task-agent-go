@@ -1,0 +1,10 @@
+Task Agent Go es una prueba de concepto del paradigma CodeAct.
+
+Este archivo se utiliza para demostrar funciones del agente como:
+buscar texto,
+generar resúmenes,
+contar palabras,
+analizar contenido
+y ejecutar acciones automatizadas.
+
+El proyecto fue desarrollado en Go con enfoque práctico y explicable.

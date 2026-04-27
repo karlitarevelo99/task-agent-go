@@ -1,0 +1,5 @@
+agent_action.bat
+*.exe
+*.log
+.DS_Store
+.vscode/
